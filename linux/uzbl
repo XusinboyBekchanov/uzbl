@@ -1,0 +1,174 @@
+// Oʻzbekcha (lotin yozuvi) klaviatura terilmasi
+// https://github.com/XusinboyBekchanov/uzbl
+// tools/generate.py bilan variant*/ *.klc fayllaridan yasalgan.
+
+// 1-variant
+default partial alphanumeric_keys
+xkb_symbols "basic" {
+    name[Group1] = "Oʻzbekcha (lotin yozuvi)";
+
+    key <TLDE> { type[Group1] = "FOUR_LEVEL", [ U02BB         , asciitilde    , U2018         , grave ] };
+    key <AE01> { type[Group1] = "FOUR_LEVEL", [ 1             , exclam        , U00B9         , U221A ] };
+    key <AE02> { type[Group1] = "FOUR_LEVEL", [ 2             , at            , U00B2         , U222B ] };
+    key <AE03> { type[Group1] = "FOUR_LEVEL", [ 3             , numbersign    , U00B3         , U2116 ] };
+    key <AE04> { type[Group1] = "FOUR_LEVEL", [ 4             , dollar        , U2074         , U00A2 ] };
+    key <AE05> { type[Group1] = "FOUR_LEVEL", [ 5             , percent       , U2075         , U2030 ] };
+    key <AE06> { type[Group1] = "FOUR_LEVEL", [ 6             , asciicircum   , U2076         , U00B6 ] };
+    key <AE07> { type[Group1] = "FOUR_LEVEL", [ 7             , ampersand     , U2077         , U00A7 ] };
+    key <AE08> { type[Group1] = "FOUR_LEVEL", [ 8             , asterisk      , U2078         , U2219 ] };
+    key <AE09> { type[Group1] = "FOUR_LEVEL", [ 9             , parenleft     , U2079         , U221E ] };
+    key <AE10> { type[Group1] = "FOUR_LEVEL", [ 0             , parenright    , U2070         , U00B0 ] };
+    key <AE11> { type[Group1] = "FOUR_LEVEL", [ minus         , underscore    , U2014         , U00B1 ] };
+    key <AE12> { type[Group1] = "FOUR_LEVEL", [ equal         , plus          , U2248         , U2260 ] };
+    key <AD01> { type[Group1] = "FOUR_LEVEL_SEMIALPHABETIC", [ q             , Q             , U20AC         , VoidSymbol ] };
+    key <AD02> { type[Group1] = "FOUR_LEVEL_SEMIALPHABETIC", [ w             , W             , U03C2         , VoidSymbol ] };
+    key <AD03> { type[Group1] = "FOUR_LEVEL_SEMIALPHABETIC", [ e             , E             , U03B5         , U03A3 ] };
+    key <AD04> { type[Group1] = "FOUR_LEVEL_SEMIALPHABETIC", [ r             , R             , U03C1         , U00AE ] };
+    key <AD05> { type[Group1] = "FOUR_LEVEL_SEMIALPHABETIC", [ t             , T             , U03C4         , U2122 ] };
+    key <AD06> { type[Group1] = "FOUR_LEVEL_SEMIALPHABETIC", [ y             , Y             , U03C5         , U00A5 ] };
+    key <AD07> { type[Group1] = "FOUR_LEVEL_SEMIALPHABETIC", [ u             , U             , U03B8         , VoidSymbol ] };
+    key <AD08> { type[Group1] = "FOUR_LEVEL_SEMIALPHABETIC", [ i             , I             , U03B9         , VoidSymbol ] };
+    key <AD09> { type[Group1] = "FOUR_LEVEL_SEMIALPHABETIC", [ o             , O             , U03BF         , VoidSymbol ] };
+    key <AD10> { type[Group1] = "FOUR_LEVEL_SEMIALPHABETIC", [ p             , P             , U03C0         , U2117 ] };
+    key <AD11> { type[Group1] = "FOUR_LEVEL", [ bracketleft   , braceleft     , U201E         , U00AB ] };
+    key <AD12> { type[Group1] = "FOUR_LEVEL", [ bracketright  , braceright    , U201C         , U00BB ] };
+    key <AC01> { type[Group1] = "FOUR_LEVEL_SEMIALPHABETIC", [ a             , A             , U03B1         , VoidSymbol ] };
+    key <AC02> { type[Group1] = "FOUR_LEVEL_SEMIALPHABETIC", [ s             , S             , U03C3         , U2120 ] };
+    key <AC03> { type[Group1] = "FOUR_LEVEL_ALPHABETIC", [ d             , D             , U03B4         , U0394 ] };
+    key <AC04> { type[Group1] = "FOUR_LEVEL_SEMIALPHABETIC", [ f             , F             , U03C6         , U00A3 ] };
+    key <AC05> { type[Group1] = "FOUR_LEVEL_SEMIALPHABETIC", [ g             , G             , U03B3         , VoidSymbol ] };
+    key <AC06> { type[Group1] = "FOUR_LEVEL_SEMIALPHABETIC", [ h             , H             , U03B7         , VoidSymbol ] };
+    key <AC07> { type[Group1] = "FOUR_LEVEL_SEMIALPHABETIC", [ j             , J             , U03BE         , U2261 ] };
+    key <AC08> { type[Group1] = "FOUR_LEVEL_SEMIALPHABETIC", [ k             , K             , U03BA         , U2191 ] };
+    key <AC09> { type[Group1] = "FOUR_LEVEL_ALPHABETIC", [ l             , L             , U03BB         , U039B ] };
+    key <AC10> { type[Group1] = "FOUR_LEVEL", [ semicolon     , colon         , U205E         , U00F7 ] };
+    key <AC11> { type[Group1] = "FOUR_LEVEL", [ U02BC         , quotedbl      , U2019         , apostrophe ] };
+    key <BKSL> { type[Group1] = "FOUR_LEVEL", [ backslash     , bar           , U2020         , U2021 ] };
+    key <AB01> { type[Group1] = "FOUR_LEVEL_SEMIALPHABETIC", [ z             , Z             , U03B6         , VoidSymbol ] };
+    key <AB02> { type[Group1] = "FOUR_LEVEL_SEMIALPHABETIC", [ x             , X             , U03C7         , U00D7 ] };
+    key <AB03> { type[Group1] = "FOUR_LEVEL_SEMIALPHABETIC", [ c             , C             , U03C8         , U00A9 ] };
+    key <AB04> { type[Group1] = "FOUR_LEVEL_ALPHABETIC", [ v             , V             , U03C9         , U03A9 ] };
+    key <AB05> { type[Group1] = "FOUR_LEVEL_SEMIALPHABETIC", [ b             , B             , U03B2         , VoidSymbol ] };
+    key <AB06> { type[Group1] = "FOUR_LEVEL_SEMIALPHABETIC", [ n             , N             , U03BD         , U2194 ] };
+    key <AB07> { type[Group1] = "FOUR_LEVEL_SEMIALPHABETIC", [ m             , M             , U03BC         , U2193 ] };
+    key <AB08> { type[Group1] = "FOUR_LEVEL", [ comma         , less          , U2264         , U2190 ] };
+    key <AB09> { type[Group1] = "FOUR_LEVEL", [ period        , greater       , U2265         , U2192 ] };
+    key <AB10> { type[Group1] = "FOUR_LEVEL", [ slash         , question      , U2026         , U2022 ] };
+    key <LSGT> { type[Group1] = "FOUR_LEVEL", [ backslash     , bar           , VoidSymbol    , VoidSymbol ] };
+
+    include "level3(ralt_switch)"
+};
+
+// 2-variant
+partial alphanumeric_keys
+xkb_symbols "v2" {
+    name[Group1] = "Oʻzbekcha (lotin yozuvi, 2-variant)";
+
+    key <TLDE> { type[Group1] = "FOUR_LEVEL", [ U02BC         , asciitilde    , U2019         , grave ] };
+    key <AE01> { type[Group1] = "FOUR_LEVEL", [ 1             , exclam        , U00B9         , U221A ] };
+    key <AE02> { type[Group1] = "FOUR_LEVEL", [ 2             , at            , U00B2         , U222B ] };
+    key <AE03> { type[Group1] = "FOUR_LEVEL", [ 3             , numbersign    , U00B3         , U2116 ] };
+    key <AE04> { type[Group1] = "FOUR_LEVEL", [ 4             , dollar        , U2074         , U00A2 ] };
+    key <AE05> { type[Group1] = "FOUR_LEVEL", [ 5             , percent       , U2075         , U2030 ] };
+    key <AE06> { type[Group1] = "FOUR_LEVEL", [ 6             , asciicircum   , U2076         , U00B6 ] };
+    key <AE07> { type[Group1] = "FOUR_LEVEL", [ 7             , ampersand     , U2077         , U00A7 ] };
+    key <AE08> { type[Group1] = "FOUR_LEVEL", [ 8             , asterisk      , U2078         , U2219 ] };
+    key <AE09> { type[Group1] = "FOUR_LEVEL", [ 9             , parenleft     , U2079         , U221E ] };
+    key <AE10> { type[Group1] = "FOUR_LEVEL", [ 0             , parenright    , U2070         , U00B0 ] };
+    key <AE11> { type[Group1] = "FOUR_LEVEL", [ minus         , underscore    , U2014         , U00B1 ] };
+    key <AE12> { type[Group1] = "FOUR_LEVEL", [ equal         , plus          , U2248         , U2260 ] };
+    key <AD01> { type[Group1] = "FOUR_LEVEL_SEMIALPHABETIC", [ q             , Q             , U20AC         , VoidSymbol ] };
+    key <AD02> { type[Group1] = "FOUR_LEVEL_SEMIALPHABETIC", [ w             , W             , U03C2         , VoidSymbol ] };
+    key <AD03> { type[Group1] = "FOUR_LEVEL_SEMIALPHABETIC", [ e             , E             , U03B5         , U03A3 ] };
+    key <AD04> { type[Group1] = "FOUR_LEVEL_SEMIALPHABETIC", [ r             , R             , U03C1         , U00AE ] };
+    key <AD05> { type[Group1] = "FOUR_LEVEL_SEMIALPHABETIC", [ t             , T             , U03C4         , U2122 ] };
+    key <AD06> { type[Group1] = "FOUR_LEVEL_SEMIALPHABETIC", [ y             , Y             , U03C5         , U00A5 ] };
+    key <AD07> { type[Group1] = "FOUR_LEVEL_SEMIALPHABETIC", [ u             , U             , U03B8         , VoidSymbol ] };
+    key <AD08> { type[Group1] = "FOUR_LEVEL_SEMIALPHABETIC", [ i             , I             , U03B9         , VoidSymbol ] };
+    key <AD09> { type[Group1] = "FOUR_LEVEL_SEMIALPHABETIC", [ o             , O             , U03BF         , VoidSymbol ] };
+    key <AD10> { type[Group1] = "FOUR_LEVEL_SEMIALPHABETIC", [ p             , P             , U03C0         , U2117 ] };
+    key <AD11> { type[Group1] = "FOUR_LEVEL", [ bracketleft   , braceleft     , U201E         , U00AB ] };
+    key <AD12> { type[Group1] = "FOUR_LEVEL", [ bracketright  , braceright    , U201C         , U00BB ] };
+    key <AC01> { type[Group1] = "FOUR_LEVEL_SEMIALPHABETIC", [ a             , A             , U03B1         , VoidSymbol ] };
+    key <AC02> { type[Group1] = "FOUR_LEVEL_SEMIALPHABETIC", [ s             , S             , U03C3         , U2120 ] };
+    key <AC03> { type[Group1] = "FOUR_LEVEL_ALPHABETIC", [ d             , D             , U03B4         , U0394 ] };
+    key <AC04> { type[Group1] = "FOUR_LEVEL_SEMIALPHABETIC", [ f             , F             , U03C6         , U00A3 ] };
+    key <AC05> { type[Group1] = "FOUR_LEVEL_SEMIALPHABETIC", [ g             , G             , U03B3         , VoidSymbol ] };
+    key <AC06> { type[Group1] = "FOUR_LEVEL_SEMIALPHABETIC", [ h             , H             , U03B7         , VoidSymbol ] };
+    key <AC07> { type[Group1] = "FOUR_LEVEL_SEMIALPHABETIC", [ j             , J             , U03BE         , U2261 ] };
+    key <AC08> { type[Group1] = "FOUR_LEVEL_SEMIALPHABETIC", [ k             , K             , U03BA         , U2191 ] };
+    key <AC09> { type[Group1] = "FOUR_LEVEL_ALPHABETIC", [ l             , L             , U03BB         , U039B ] };
+    key <AC10> { type[Group1] = "FOUR_LEVEL", [ semicolon     , colon         , U205E         , U00F7 ] };
+    key <AC11> { type[Group1] = "FOUR_LEVEL", [ U02BB         , quotedbl      , U2018         , apostrophe ] };
+    key <BKSL> { type[Group1] = "FOUR_LEVEL", [ backslash     , bar           , U2020         , U2021 ] };
+    key <AB01> { type[Group1] = "FOUR_LEVEL_SEMIALPHABETIC", [ z             , Z             , U03B6         , VoidSymbol ] };
+    key <AB02> { type[Group1] = "FOUR_LEVEL_SEMIALPHABETIC", [ x             , X             , U03C7         , U00D7 ] };
+    key <AB03> { type[Group1] = "FOUR_LEVEL_SEMIALPHABETIC", [ c             , C             , U03C8         , U00A9 ] };
+    key <AB04> { type[Group1] = "FOUR_LEVEL_ALPHABETIC", [ v             , V             , U03C9         , U03A9 ] };
+    key <AB05> { type[Group1] = "FOUR_LEVEL_SEMIALPHABETIC", [ b             , B             , U03B2         , VoidSymbol ] };
+    key <AB06> { type[Group1] = "FOUR_LEVEL_SEMIALPHABETIC", [ n             , N             , U03BD         , U2194 ] };
+    key <AB07> { type[Group1] = "FOUR_LEVEL_SEMIALPHABETIC", [ m             , M             , U03BC         , U2193 ] };
+    key <AB08> { type[Group1] = "FOUR_LEVEL", [ comma         , less          , U2264         , U2190 ] };
+    key <AB09> { type[Group1] = "FOUR_LEVEL", [ period        , greater       , U2265         , U2192 ] };
+    key <AB10> { type[Group1] = "FOUR_LEVEL", [ slash         , question      , U2026         , U2022 ] };
+    key <LSGT> { type[Group1] = "FOUR_LEVEL", [ backslash     , bar           , VoidSymbol    , VoidSymbol ] };
+
+    include "level3(ralt_switch)"
+};
+
+// 3-variant
+partial alphanumeric_keys
+xkb_symbols "v3" {
+    name[Group1] = "Oʻzbekcha (lotin yozuvi, 3-variant)";
+
+    key <TLDE> { type[Group1] = "FOUR_LEVEL", [ U02BB         , asciitilde    , U2018         , grave ] };
+    key <AE01> { type[Group1] = "FOUR_LEVEL", [ 1             , exclam        , U00B9         , U221A ] };
+    key <AE02> { type[Group1] = "FOUR_LEVEL", [ 2             , at            , U00B2         , U222B ] };
+    key <AE03> { type[Group1] = "FOUR_LEVEL", [ 3             , numbersign    , U00B3         , U2116 ] };
+    key <AE04> { type[Group1] = "FOUR_LEVEL", [ 4             , dollar        , U2074         , U00A2 ] };
+    key <AE05> { type[Group1] = "FOUR_LEVEL", [ 5             , percent       , U2075         , U2030 ] };
+    key <AE06> { type[Group1] = "FOUR_LEVEL", [ 6             , asciicircum   , U2076         , U00B6 ] };
+    key <AE07> { type[Group1] = "FOUR_LEVEL", [ 7             , ampersand     , U2077         , U00A7 ] };
+    key <AE08> { type[Group1] = "FOUR_LEVEL", [ 8             , asterisk      , U2078         , U2219 ] };
+    key <AE09> { type[Group1] = "FOUR_LEVEL", [ 9             , parenleft     , U2079         , U221E ] };
+    key <AE10> { type[Group1] = "FOUR_LEVEL", [ 0             , parenright    , U2070         , U00B0 ] };
+    key <AE11> { type[Group1] = "FOUR_LEVEL", [ minus         , underscore    , U2014         , U00B1 ] };
+    key <AE12> { type[Group1] = "FOUR_LEVEL", [ equal         , plus          , U2248         , U2260 ] };
+    key <AD01> { type[Group1] = "FOUR_LEVEL_SEMIALPHABETIC", [ q             , Q             , U20AC         , VoidSymbol ] };
+    key <AD02> { type[Group1] = "FOUR_LEVEL_SEMIALPHABETIC", [ w             , W             , U03C2         , VoidSymbol ] };
+    key <AD03> { type[Group1] = "FOUR_LEVEL_SEMIALPHABETIC", [ e             , E             , U03B5         , U03A3 ] };
+    key <AD04> { type[Group1] = "FOUR_LEVEL_SEMIALPHABETIC", [ r             , R             , U03C1         , U00AE ] };
+    key <AD05> { type[Group1] = "FOUR_LEVEL_SEMIALPHABETIC", [ t             , T             , U03C4         , U2122 ] };
+    key <AD06> { type[Group1] = "FOUR_LEVEL_SEMIALPHABETIC", [ y             , Y             , U03C5         , U00A5 ] };
+    key <AD07> { type[Group1] = "FOUR_LEVEL_SEMIALPHABETIC", [ u             , U             , U03B8         , VoidSymbol ] };
+    key <AD08> { type[Group1] = "FOUR_LEVEL_SEMIALPHABETIC", [ i             , I             , U03B9         , VoidSymbol ] };
+    key <AD09> { type[Group1] = "FOUR_LEVEL_ALPHABETIC", [ o             , O             , odiaeresis    , Odiaeresis ] };
+    key <AD10> { type[Group1] = "FOUR_LEVEL_SEMIALPHABETIC", [ p             , P             , U03C0         , U2117 ] };
+    key <AD11> { type[Group1] = "FOUR_LEVEL", [ bracketleft   , braceleft     , U201E         , U00AB ] };
+    key <AD12> { type[Group1] = "FOUR_LEVEL", [ bracketright  , braceright    , U201C         , U00BB ] };
+    key <AC01> { type[Group1] = "FOUR_LEVEL_SEMIALPHABETIC", [ a             , A             , U03B1         , VoidSymbol ] };
+    key <AC02> { type[Group1] = "FOUR_LEVEL_ALPHABETIC", [ s             , S             , scedilla      , Scedilla ] };
+    key <AC03> { type[Group1] = "FOUR_LEVEL_ALPHABETIC", [ d             , D             , U03B4         , U0394 ] };
+    key <AC04> { type[Group1] = "FOUR_LEVEL_SEMIALPHABETIC", [ f             , F             , U03C6         , U00A3 ] };
+    key <AC05> { type[Group1] = "FOUR_LEVEL_ALPHABETIC", [ g             , G             , gbreve        , Gbreve ] };
+    key <AC06> { type[Group1] = "FOUR_LEVEL_SEMIALPHABETIC", [ h             , H             , U03B7         , VoidSymbol ] };
+    key <AC07> { type[Group1] = "FOUR_LEVEL_SEMIALPHABETIC", [ j             , J             , U03BE         , U2261 ] };
+    key <AC08> { type[Group1] = "FOUR_LEVEL_SEMIALPHABETIC", [ k             , K             , U03BA         , U2191 ] };
+    key <AC09> { type[Group1] = "FOUR_LEVEL_ALPHABETIC", [ l             , L             , U03BB         , U039B ] };
+    key <AC10> { type[Group1] = "FOUR_LEVEL", [ semicolon     , colon         , U205E         , U00F7 ] };
+    key <AC11> { type[Group1] = "FOUR_LEVEL", [ U02BC         , quotedbl      , U2019         , apostrophe ] };
+    key <BKSL> { type[Group1] = "FOUR_LEVEL", [ backslash     , bar           , U2020         , U2021 ] };
+    key <AB01> { type[Group1] = "FOUR_LEVEL_SEMIALPHABETIC", [ z             , Z             , U03B6         , VoidSymbol ] };
+    key <AB02> { type[Group1] = "FOUR_LEVEL_SEMIALPHABETIC", [ x             , X             , U03C7         , U00D7 ] };
+    key <AB03> { type[Group1] = "FOUR_LEVEL_ALPHABETIC", [ c             , C             , ccedilla      , Ccedilla ] };
+    key <AB04> { type[Group1] = "FOUR_LEVEL_ALPHABETIC", [ v             , V             , U03C9         , U03A9 ] };
+    key <AB05> { type[Group1] = "FOUR_LEVEL_SEMIALPHABETIC", [ b             , B             , U03B2         , U00A9 ] };
+    key <AB06> { type[Group1] = "FOUR_LEVEL_SEMIALPHABETIC", [ n             , N             , U03BD         , U2194 ] };
+    key <AB07> { type[Group1] = "FOUR_LEVEL_SEMIALPHABETIC", [ m             , M             , U03BC         , U2193 ] };
+    key <AB08> { type[Group1] = "FOUR_LEVEL", [ comma         , less          , U2264         , U2190 ] };
+    key <AB09> { type[Group1] = "FOUR_LEVEL", [ period        , greater       , U2265         , U2192 ] };
+    key <AB10> { type[Group1] = "FOUR_LEVEL", [ slash         , question      , U2026         , U2022 ] };
+    key <LSGT> { type[Group1] = "FOUR_LEVEL", [ backslash     , bar           , VoidSymbol    , VoidSymbol ] };
+
+    include "level3(ralt_switch)"
+};

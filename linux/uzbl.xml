@@ -1,0 +1,24 @@
+<layout>
+  <configItem>
+    <name>uzbl</name>
+    <shortDescription>uz</shortDescription>
+    <description>Oʻzbekcha (lotin yozuvi)</description>
+    <languageList>
+      <iso639Id>uzb</iso639Id>
+    </languageList>
+  </configItem>
+  <variantList>
+    <variant>
+      <configItem>
+        <name>v2</name>
+        <description>Oʻzbekcha (lotin yozuvi, 2-variant)</description>
+      </configItem>
+    </variant>
+    <variant>
+      <configItem>
+        <name>v3</name>
+        <description>Oʻzbekcha (lotin yozuvi, 3-variant)</description>
+      </configItem>
+    </variant>
+  </variantList>
+</layout>

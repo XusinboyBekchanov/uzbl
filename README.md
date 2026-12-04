@@ -1,6 +1,6 @@
 # Oʻzbekcha (lotin yozuvi) klaviatura terilmasi
 
-Windows uchun oʻzbek lotin alifbosi klaviatura terilmasi.
+Windows, macOS va Linux uchun oʻzbek lotin alifbosi klaviatura terilmasi.
 
 Windows bilan birga keladigan oʻzbek lotin klaviatura terilmasida Oʻ oʻ, Gʻ gʻ
 harflari va tutuq belgisi uchun kerak boʻlgan yuqoriga va pastga qaragan vergul
@@ -19,10 +19,34 @@ Barcha versiyalar: [Releases](https://github.com/XusinboyBekchanov/uzbl/releases
 
 ## Oʻrnatish
 
+### Windows
+
 1. Kerakli variantning arxiv faylini yuklab oling.
 2. Arxivdan chiqarib, `setup.exe` faylini ishga tushiring.
 3. Oʻrnatish tugagach, tizimda **Oʻzbekcha (lotin yozuvi)** nomli klaviatura
    terilmasi paydo boʻladi.
+
+### macOS
+
+`macos/Uzbek Latin.bundle` ni `~/Library/Keyboard Layouts/` ga koʻchiring,
+tizimdan chiqib qayta kiring va Input Sources da Uzbek tilidan kerakli
+variantni qoʻshing. AltGr oʻrniga Option (⌥) tugmasi ishlatiladi.
+Batafsil: [macos/README.md](macos/README.md).
+
+### Linux
+
+```sh
+cd linux
+sudo ./install.sh
+```
+
+Soʻng tizimdan chiqib qayta kiring va sozlamalarda
+**Oʻzbekcha (lotin yozuvi)** ni qoʻshing.
+Batafsil: [linux/README.md](linux/README.md).
+
+macOS va Linux fayllari Windows dagi `.klc` fayllardan
+[tools/generate.py](tools/generate.py) bilan yasalgan, shuning uchun tugmalar
+hamma tizimda bir xil.
 
 ## 1-variant
 

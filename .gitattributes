@@ -1,2 +1,8 @@
 *.klc binary
 *.doc binary
+*.sh text eol=lf
+*.py text eol=lf
+*.xml text eol=lf
+*.keylayout text eol=lf
+*.plist text eol=lf
+linux/uzbl text eol=lf
