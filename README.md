@@ -15,6 +15,10 @@ Ushbu klaviatura terilmasi shu muammoni hal qiladi.
 | 2-variant | 1-variantdan farqi: okina va tutuq belgisining oʻrni almashgan | [uzblat.zip](https://github.com/XusinboyBekchanov/uzbl/releases/download/2-variant/uzblat.zip) |
 | 3-variant | 1-variant va yangi alifbo harflari: Ç ç, Ş ş, Ğ ğ, Ö ö | [uzbl3.zip](https://github.com/XusinboyBekchanov/uzbl/releases/download/3-variant/uzbl3.zip) |
 
+macOS va Linux uchun (uchala variant bitta arxivda):
+[uzbl-macos.zip](https://github.com/XusinboyBekchanov/uzbl/releases/download/3-variant/uzbl-macos.zip),
+[uzbl-linux.tar.gz](https://github.com/XusinboyBekchanov/uzbl/releases/download/3-variant/uzbl-linux.tar.gz).
+
 Barcha versiyalar: [Releases](https://github.com/XusinboyBekchanov/uzbl/releases).
 
 ## Oʻrnatish
@@ -28,7 +32,8 @@ Barcha versiyalar: [Releases](https://github.com/XusinboyBekchanov/uzbl/releases
 
 ### macOS
 
-`macos/Uzbek Latin.bundle` ni `~/Library/Keyboard Layouts/` ga koʻchiring,
+`uzbl-macos.zip` ni yuklab oling, undagi `macos/Uzbek Latin.bundle` ni
+`~/Library/Keyboard Layouts/` ga koʻchiring,
 tizimdan chiqib qayta kiring va Input Sources da Uzbek tilidan kerakli
 variantni qoʻshing. AltGr oʻrniga Option (⌥) tugmasi ishlatiladi.
 Batafsil: [macos/README.md](macos/README.md).
@@ -36,6 +41,7 @@ Batafsil: [macos/README.md](macos/README.md).
 ### Linux
 
 ```sh
+tar xzf uzbl-linux.tar.gz
 cd linux
 sudo ./install.sh
 ```
