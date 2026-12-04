@@ -28,9 +28,13 @@ Barcha versiyalar: [Releases](https://github.com/XusinboyBekchanov/uzbl/releases
 
 ![1-variant](images/variant1.jpg)
 
+Batafsil: [variant1/README.md](variant1/README.md).
+
 ## 2-variant
 
 ![2-variant](images/variant2.gif)
+
+Batafsil: [variant2/README.md](variant2/README.md).
 
 ## 3-variant
 
